@@ -1,0 +1,15 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+api.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Runtime data / logs
+*.log
+*.db
+*.bak
